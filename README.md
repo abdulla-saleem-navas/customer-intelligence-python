@@ -17,3 +17,21 @@ This project analyzes customer data to understand customer behavior and generate
 - Python
 - Pandas
 - Scikit-learn
+
+## Tech stack
+Python · Pandas · NumPy · Matplotlib · Scikit-learn
+
+## Setup
+> Source code / notebook upload is pending — this repository currently contains project documentation only.
+
+Typical local setup once code is added:
+1. Install Python 3.
+2. Clone this repository.
+3. Install dependencies: `pip install pandas numpy matplotlib scikit-learn`
+4. Run the analysis script/notebook.
+
+## Screenshots / results
+_Charts and results to be added._
+
+## Author
+Abdulla Saleem — [LinkedIn](https://www.linkedin.com/in/abdulla-saleem-37a029215/)
