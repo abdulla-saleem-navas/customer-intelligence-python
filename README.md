@@ -1,15 +1,19 @@
 # Customer Intelligence (Python)
 
-A planned Python project by Abdulla Saleem for exploring customer intelligence: understanding customer behavior and turning customer data into useful insights.
+A customer intelligence project built by Abdulla Saleem using Python, Pandas, and Scikit-learn.
 
-## Status
+## About the project
 
-This repository currently contains documentation only. No code has been added yet, and no features are implemented or claimed.
+This project analyzes customer data to understand customer behavior and generate useful insights, using Pandas for data handling and analysis and Scikit-learn for machine learning.
 
-## Planned scope
+## Key areas
 
-- Organizing and cleaning customer data
-- Exploring patterns in customer behavior
-- Summarizing insights in a clear, readable form
+- Customer data analysis with Pandas
+- Machine learning with Scikit-learn
+- Deriving insights into customer behavior from data
 
-These are goals for future work, not completed functionality. Code will be added here as the project is developed.
+## Technologies
+
+- Python
+- Pandas
+- Scikit-learn
